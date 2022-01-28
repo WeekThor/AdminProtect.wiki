@@ -3,14 +3,14 @@ Command: /kick &lt;player&gt; [reason...]
 <br>Permission to use: `adminprotect.kick.use`
 
 Kick the specified player from the server. If the player has protection permission `adminprotect.kick.protect` he will not be kicked.<br>
-But super-admins (OP or from console) who has `adminprotect.kick.use.protected` can ban players with protection anyway.
+But super-admins (OP or console) who has `adminprotect.kick.use.protected` can kick players with protection anyway.
 
 # Ban
 Command: /ban &lt;player&gt; [reason...]
 <br>Permission to use: `adminprotect.ban.use`
 
 Permanently ban the specified player. If the player has protection permission `adminprotect.ban.protect` he will not be banned.<br>
-But super-admins (OP or from console) who has `adminprotect.ban.use.protected` can ban players with protection anyway.
+But super-admins (OP or console) who has `adminprotect.ban.use.protected` can ban players with protection anyway.
 
 If the player is offline, you must have permission `adminprotect.ban.use.offline` to ban him.<br>
 NOTE: if player is offline, plugin can't check, has he protection permission or not.
