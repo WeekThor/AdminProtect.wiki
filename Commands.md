@@ -48,13 +48,13 @@ Ban duration is specifying without spaces: `/tban Steve 1h30m` will ban Steve fo
 
 # IP ban
 ### Temporary IP ban command
-Command: /tempban-ip &lt;player:IP&gt; &lt;date or duration&gt; [reason...]
+Command: /tempban-ip &lt;player|IP&gt; &lt;date or duration&gt; [reason...]
 <br>Aliases: /tban-ip, /tbanip, /tempbanip
 <br>Permission to use: `adminprotect.banip.use`
 
 Temporary ban IP address belonging to the specified player or temporary ban the specified IP.
 ### Permanently IP ban command
-Command: /ban-ip &lt;player:IP&gt; [reason...]
+Command: /ban-ip &lt;player|IP&gt; [reason...]
 <br>Aliases: /banip
 <br>Permission to use: `adminprotect.banip.use.permanent`
 
@@ -80,3 +80,10 @@ Command: /pardon-ip &lt;address&gt;
 <br>Permission to use: `adminprotect.unbanip.use`
 
 Unban the specified IP address. If the address was banned by &lt;admin&gt; and you have permission `adminprotect.unban.except.<admin>` (where &lt;admin&gt; is admin nick in lowercase) IP will be not unbanned.
+
+# Baninfo
+Command: /baninfo &lt;player|address&gt;  
+Aliases: /bi  
+Permission to use: `adminprotect.baninfo.use`
+
+Displays information about player's (or IP's) active ban and shows can you unban this player or not.
