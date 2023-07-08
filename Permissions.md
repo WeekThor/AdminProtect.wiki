@@ -8,10 +8,12 @@ Permissions are presented in a hierarchical order
   - _adminprotect.kick_ - grants all kick permissions
     - **adminprotect.kick.protect** – Protection from being kicked
     - **adminprotect.kick.use** – Allows to use /kick command
+    - **adminprotect.kick.use.multiple** – Allows to use /multikick command for multiple kick
     - **adminprotect.kick.use.protected** – Allows to kick players with protection
   - _adminprotect.ban_ - grants all ban permissions
     - **adminprotect.ban.protect** – Protection from being permanently banned
     - **adminprotect.ban.use** – Allows to use /ban for permanently ban
+    - **adminprotect.ban.use.multiple** – Allows to use /multiban command for multiple ban
     - **adminprotect.ban.use.offline** – Allows to ban players that are offline
     - **adminprotect.ban.use.protected** – Allows to ban players with protection
   - _adminprotect.tempban_ - grants all tempban permissions
