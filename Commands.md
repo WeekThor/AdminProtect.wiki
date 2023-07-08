@@ -5,6 +5,13 @@ Command: /kick &lt;player&gt; [reason...]
 Kick the specified player from the server. If the player has protection permission `adminprotect.kick.protect` he will not be kicked.<br>
 But super-admins (OP or console) who has `adminprotect.kick.use.protected` can kick players with protection anyway.
 
+## Multiple kick
+Command: /mkick &lt;players&gt; [reason...]
+<br>Permission to use: `adminprotect.kick.use.multiple`
+
+Kick the specified players, separated by commas. For example `/mkick Steve,Alex Get out!`.<br>
+This command will send in chat broadcasts for every specified players. If one of specified players has protection permission `adminprotect.kick.protect`, he will not be kicked and you will get an a error message, but other specified players who hasn't this permission will be kicked anyway.
+
 # Ban
 Command: /ban &lt;player&gt; [reason...]
 <br>Permission to use: `adminprotect.ban.use`
@@ -17,6 +24,14 @@ NOTE: if player is offline, plugin can't check, has he protection permission or 
 
 Also if the player is already banned by &lt;admin&gt; and you have permission `adminprotect.unban.except.<admin>` (where &lt;admin&gt; is admin nick in lowercase) you will be not able to change the ban.<br>
 For example: Steve has been temporary banned by WeekThor. If you have `adminprotect.unban.except.weekthor` you are not permitted to permanently ban Steve or change his ban duration before Steve will be unbanned.
+
+## Multiple ban
+Command: /mban &lt;players&gt; [reason...]
+<br>Permission to use: `adminprotect.ban.use.multiple`
+
+Ban the specified players, separated by commas. For example `/mban Steve,Alex Get out!`.<br>
+This command will send in chat broadcasts for every specified players.<br>
+Also all the protection permissions (`adminprotect.ban.protect`,`adminprotect.ban.use.offline` and `adminprotect.unban.except.<admin>`) are working with multiple ban command and you will get a error messages for every player you can't ban, but other players (who can be banned by you) will be banned.
 
 # Temporary ban
 Command: /tempban &lt;player&gt; &lt;date or duration&gt; [reason...]
